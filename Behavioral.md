@@ -22,36 +22,36 @@ Acredito que nesse caso também podemos utilizar o Mediator, pois ele é um padr
 
 **Chain of Responsibility:**
 
-**Prós**
+**Vantagens**
  
 * Você pode controlar a ordem de tratamento dos pedidos.
 * Princípio de responsabilidade única. Você pode desacoplar classes que invocam operações de classes que realizam operações.
 * Princípio aberto/fechado. Você pode introduzir novos handlers na aplicação sem quebrar o código cliente existente
 
-**Contras**
+**Desvantagens**
  
 * Alguns pedidos podem acabar sem tratamento.
 
 **Observer:**
 
-**Prós**
+**Vantagens**
  
 * Princípio aberto/fechado. Você pode introduzir novas classes assinantes sem ter que mudar o código da publicadora (e vice versa se existe uma interface publicadora).
 * Você pode estabelecer relações entre objetos durante a execução.
 
-**Contras**  
+**Desvantagens**  
 * Assinantes são notificados em ordem aleatória
 
 
 **Mediator:**
 
-**Prós**
+**Vantagens**
  
 * Diminuí consideravelmente o acoplamento (entre os Colegas) e consequentemente aumenta o reuso.
 * Ocorre a eliminação de relacionamentos muitos para muitos (N para N)
 * A política de comunicações fica centralizada no Mediator, logo, podemos alterar essa política sem precisar alterar os Colegas.
 
-**Contras**
+**Desvantagens**
   
 * Em termos práticos a tendência do padrão Mediator é tornar-se complexo.A troca de complexidade, inicialmente na interação e, após a aplicação do padrão, a complexidade passa a ficar no Mediator o que dificulta a manutenção.
 
