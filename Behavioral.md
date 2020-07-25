@@ -29,7 +29,7 @@ Acredito que nesse caso também podemos utilizar o Mediator, pois ele é um padr
  
 * Você pode controlar a ordem de tratamento dos pedidos.
 * Princípio de responsabilidade única: Você pode desacoplar classes que invocam operações de classes que realizam operações.
-* Princípio aberto/fechado. Você pode introduzir novos handlers na aplicação sem quebrar o código cliente existente
+* Princípio aberto/fechado: Você pode introduzir novos handlers na aplicação sem quebrar o código cliente existente
 
 **Desvantagens**
  
