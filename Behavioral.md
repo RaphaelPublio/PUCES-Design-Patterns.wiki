@@ -21,7 +21,7 @@ O mais importante desse padrão é que ele permite que você ligue vários handl
 
 Como nós precisamos ainda de um mecanismo de auditoria para logar quando, quais, de onde vieram e o conteúdo da mensagem desses comandos, para esse caso eu utilizaria o método Observer, pois ele permite que você defina um mecanismo de assinatura para notificar múltiplos objetos sobre quaisquer eventos que aconteçam com o objeto que eles estão observando, ou seja, com esse método podemos saber de onde vieram e o conteúdo das mensagens desse comando.
 
-Acredito que nesse caso também podemos utilizar o Mediator, pois ele é um padrão de projeto usados frequentemente quando deseja-se encapsular como os objetos interagem, ou seja, a comunicação entre os objetos é estabelecida através do Mediator, ele pode alterar o comportamento da aplicação (programa).O padrão promove o fraco acoplamento ao evitar que objetos se referiram uns aos outros explicitamente.
+Acredito que nesse caso também podemos utilizar o Mediator, pois ele é um padrão de projeto usado frequentemente quando deseja-se encapsular como os objetos interagem, ou seja, a comunicação entre os objetos é estabelecida através do Mediator, ele pode alterar o comportamento da aplicação (programa). O padrão promove o fraco acoplamento ao evitar que objetos se referiram uns aos outros explicitamente.
 
 **Chain of Responsibility:**
 
