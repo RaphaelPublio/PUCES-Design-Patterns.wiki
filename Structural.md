@@ -23,24 +23,24 @@ Por exemplo, em interfaces gráficas, um elemento gráfico pode ser formado pela
 
 **Composite:**
 
-**Prós**
+**Vantagens**
 
 * Você pode trabalhar com estruturas de árvore complexas mais convenientemente: utilize o polimorfismo e a recursão a seu favor.
 * Princípio aberto/fechado. Você pode introduzir novos tipos de elemento na aplicação sem quebrar o código existente, o que agora funciona com a árvore de objetos.
 
-**Contras**
+**Desvantagens**
 * Pode ser difícil providenciar uma interface comum para classes cuja funcionalidade difere muito. Em certos cenários, você precisaria generalizar muito a interface componente, fazendo dela uma interface de difícil compreensão.
 
 **Decorator:**
 
-**Prós**
+**Vamtagens**
 
 * Você pode estender o comportamento de um objeto sem fazer um nova subclasse.
 * Você pode adicionar ou remover responsabilidades de um objeto no momento da execução.
 * Você pode combinar diversos comportamentos ao envolver o objeto com múltiplos decoradores.
 * Princípio de responsabilidade única. Você pode dividir uma classe monolítica que implementa muitas possíveis variantes de um comportamento em diversas classes menores.
 
-**Contras**
+**Desvantagens**
 
 * É difícil remover um invólucro de uma pilha de invólucros.
 * É difícil implementar um decorador de tal maneira que seu comportamento não dependa da ordem da pilha de decoradores.
