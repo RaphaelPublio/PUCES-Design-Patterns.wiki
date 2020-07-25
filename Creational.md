@@ -15,6 +15,8 @@ Além disso, criar conexão com um banco de dados é uma tarefa custosa, então 
 Nos **Pontos 1 e 3** eu utilizaria o Pattern Singleton, pois ele faz com que uma classe só possa ter uma instância e um ponto único de acesso a ela. Para garantir que uma classe só poderá ter uma instância, o seu construtor padrão é restringido com o modificador Private, o que determina que apenas a própria classe possa se instanciar, em seguida, disponibilizar um único método estático que retorna a única instância da classe.
 É importante utilizar esse modelo, pois o recurso do banco de dados não aceita conexões infinitas e que a conexão com o banco de dados deverá ser fechada após sua utilização, ou seja, quando usamos o singleton e se a conexão com o banco não for fechada por alguma classe, o próximo acesso retornará erro uma vez que tentará abrir uma conexão já existente.
 
+**Singleton:**
+
 **Vantagens**
 
 * Você pode ter certeza de que uma classe só terá uma única instância.
@@ -30,6 +32,8 @@ Nos **Pontos 1 e 3** eu utilizaria o Pattern Singleton, pois ele faz com que uma
 Já no **Ponto 2** eu utilizaria o Factory Method, pois ele fornece uma interface para criar objetos em uma superclasse, ou seja, ele permite que as subclasses alterem o tipo de objetos que serão criados.
 O interessante de utilizar esse modelo é quando precisamos economizar recursos do sistema reutilizando objetos existentes em vez de recriá-los.
 Como estamos trabalhando com conexão de banco de dados, o lugar mais óbvio e conveniente onde esse código deve ficar é no construtor da classe cujos objetos estamos tentando reutilizar. No entanto, um construtor deve sempre retornar novos objetos por definição. Não pode retornar instâncias existentes. Neste caso precisamos ter um método regular capaz de criar novos objetos e reutilizar os existentes.
+
+**Factory Method:**
 
 **Vantagens** 
 * Você evita acoplamentos firmes entre o criador e os produtos concretos.
